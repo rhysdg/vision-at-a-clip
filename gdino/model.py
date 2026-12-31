@@ -65,7 +65,6 @@ class OnnxGDINO:
             self.providers.insert(0, ('TensorrtExecutionProvider', {'trt_engine_cache_enable': True, 
                                                                     'trt_max_workspace_size': 4294967296,
                                                                     'trt_engine_cache_path': f'{os.path.dirname(os.path.abspath(__file__))}/data', 
-                                                                    'trt_engine_hw_compatible': True,
                                                                     'trt_sparsity_enable': True, 
                                                                     'trt_build_heuristics_enable': True,
                                                                     'trt_builder_optimization_level': 0,
